@@ -145,10 +145,4 @@ Backend
 
 ---
 
-## Author
-
-Ali
-
-EcoBuck Internship Project
-
-2026
+EcoBuck Project
